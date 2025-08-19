@@ -1,0 +1,19 @@
+grpc_server:
+  network: "tcp"
+  address: ":50053"
+
+migration:
+  notification_path: "./migrations/notification"
+
+db:
+  max_open_conns: 25
+  max_idle_conns: 25
+  conn_max_lifetime: 5
+
+kafka:
+  brokers:
+    - "localhost:9092"
+  event_notifications_topic: "event-notifications"
+  event_notifications_group_id : "email-service-group"
+
+
